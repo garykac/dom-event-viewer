@@ -68,6 +68,7 @@
 	margin-left: 30px;
 	padding: 10px 0 10px 10px;
 	display: inline-block;
+	user-select: none;
 }
 
 #div_b {
@@ -78,6 +79,7 @@
 	margin: 10px 0 10px 10px;
 	padding: 10px 0 10px 10px;
 	display: inline-block;
+	user-select: none;
 }
 
 #div_c {
@@ -90,4 +92,5 @@
 	display: inline-block;
 	min-width: 200px;
 	min-height: 30px;
+	user-select: none;
 }
